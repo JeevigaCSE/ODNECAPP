@@ -2489,4 +2489,4 @@ export default function App() {
       {screen==="hod-dashboard"   && hod   && <HodDashboard   hod={hod}   loginEmail={loginEmail} onLogout={handleLogout} />}
     </>
   );
-}pwd
+}
